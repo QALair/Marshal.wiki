@@ -1,0 +1,1 @@
+This is the root or the outer tag of the NFe
